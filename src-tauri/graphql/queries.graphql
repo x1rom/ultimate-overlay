@@ -1,0 +1,9 @@
+query SearchTournamentsQuery($name: String, $num: Int) {
+  tournaments(query: {perPage: $num, filter: {name: $name}}) {
+    nodes {
+      id
+      name
+      startAt
+    }
+  }
+}
